@@ -1,7 +1,10 @@
-def outer_function():
-    def inner_function():
-      print("I am inner function")
-
-    inner_function()
-
-outer_function()
+#hard
+def outer():
+    n=1
+    def inner():
+        nonlocal n
+        n=n*3
+    inner()
+    inner()
+    return n
+print(outer())
