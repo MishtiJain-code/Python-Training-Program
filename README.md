@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python Web Development
 
 Welcome to my Python Web Development learning repository!
@@ -53,3 +54,6 @@ To build a strong foundation in Python programming before moving towards backend
 ---
 
 **Learning by doing, one Python program at a time!** 🚀
+=======
+# Python-Training-Program
+>>>>>>> bc391ac8eb2f2fc662c8daf0e4addaee77366ef2
