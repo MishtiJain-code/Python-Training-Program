@@ -1,7 +1,7 @@
-#local variable:-
-def my_function():
-    x = 10  # Local variable
-    print("Value of x:", x)
+def outer_function():
+    def inner_function():
+      print("I am inner function")
 
-my_function()
-print("outside function",x)
+    inner_function()
+
+outer_function()
